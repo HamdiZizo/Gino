@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GINO Food Solutions - Strategic Briefing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .gino-red { color: #C41E3A; }
+        .bg-gino-red { background-color: #C41E3A; }
+        .gino-gold { color: #D4AF37; }
+        .gradient-bg { background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%); }
+        .card-hover:hover { transform: translateY(-4px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky top-0 z-50 glass border-b border-gray-200 px-4 py-3">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-gino-red text-white p-2 rounded-lg">
+                    <i data-lucide="utensils-cross"></i>
+                </div>
+                <span class="font-bold text-xl tracking-tight uppercase">Gino <span class="text-gray-500 font-light text-sm">Food Solutions</span></span>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-semibold uppercase tracking-wider">
+                <a href="#flash" class="hover:text-red-600">Flash Brief</a>
+                <a href="#metrics" class="hover:text-red-600">Current State</a>
+                <a href="#swot" class="hover:text-red-600">SWOT</a>
+                <a href="#plan" class="hover:text-red-600">90-Day Plan</a>
+            </div>
+            <button onclick="window.print()" class="bg-black text-white px-4 py-2 rounded-full text-xs font-bold flex items-center gap-2">
+                <i data-lucide="printer" class="w-4 h-4"></i> PRINT PDF
+            </button>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- HEADER SECTION -->
+        <header id="flash" class="relative overflow-hidden rounded-3xl p-8 md:p-12 text-white gradient-bg shadow-2xl">
+            <div class="relative z-10 grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <span class="bg-red-600 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-4 inline-block">Meeting Ready | Feb 2026</span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Digital & IMC <br><span class="text-red-500">Strategy Brief</span></h1>
+                    <p class="text-gray-400 text-lg max-w-md">20 Years of Excellence. Now building the Digital Authority to match.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <i data-lucide="zap" class="text-yellow-400"></i> 1-Minute Executive Summary
+                    </h3>
+                    <ul class="space-y-3 text-sm text-gray-200">
+                        <li class="flex gap-2"><i data-lucide="check-circle" class="w-5 h-5 text-green-400 shrink-0"></i> <strong>The Assets:</strong> 20 years experience, HACCP Certified, High-quality video assets already exist.</li>
+                        <li class="flex gap-2"><i data-lucide="alert-triangle" class="w-5 h-5 text-red-400 shrink-0"></i> <strong>The Problem:</strong> Invisible online. IG followers < 1,000 vs. competitors at 74,000.</li>
+                        <li class="flex gap-2"><i data-lucide="rocket" class="w-5 h-5 text-blue-400 shrink-0"></i> <strong>The Move:</strong> Aggressive TikTok first-mover strategy + Google Business Optimization + Website Rebuild.</li>
+                        <li class="flex gap-2"><i data-lucide="trending-up" class="w-5 h-5 text-purple-400 shrink-0"></i> <strong>The Market:</strong> Egypt F&B hitting $24B by 2031. Ad costs are at historic lows.</li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- PART 1: SNAPSHOT METRICS -->
+        <section id="metrics" class="space-y-6">
+            <div class="flex items-end justify-between">
+                <h2 class="text-2xl font-bold border-l-4 border-red-600 pl-4">Current Platform Status</h2>
+                <span class="text-xs text-gray-500 uppercase tracking-widest">February 2026 Live Audit</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="flex justify-between items-start mb-4">
+                        <i data-lucide="instagram" class="text-pink-600"></i>
+                        <span class="text-[10px] font-bold text-red-500 bg-red-50 px-2 py-1 rounded">-95% vs Bench</span>
+                    </div>
+                    <div class="text-3xl font-black">921</div>
+                    <div class="text-xs text-gray-500 uppercase font-bold mt-1">IG Followers</div>
+                    <div class="mt-4 h-1 w-full bg-gray-100 rounded-full overflow-hidden">
+                        <div class="h-full bg-pink-500 w-[5%]"></div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="flex justify-between items-start mb-4">
+                        <i data-lucide="video" class="text-black"></i>
+                        <span class="text-[10px] font-bold text-blue-500 bg-blue-50 px-2 py-1 rounded">Dormant</span>
+                    </div>
+                    <div class="text-3xl font-black">79</div>
+                    <div class="text-xs text-gray-500 uppercase font-bold mt-1">TikTok Followers</div>
+                    <div class="mt-4 h-1 w-full bg-gray-100 rounded-full overflow-hidden">
+                        <div class="h-full bg-black w-[2%]"></div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="flex justify-between items-start mb-4">
+                        <i data-lucide="globe" class="text-blue-600"></i>
+                        <span class="text-[10px] font-bold text-yellow-600 bg-yellow-50 px-2 py-1 rounded">Needs Build</span>
+                    </div>
+                    <div class="text-xl font-black">ginofoods.com</div>
+                    <div class="text-xs text-gray-500 uppercase font-bold mt-1">Website Status</div>
+                    <p class="text-[10px] mt-2 text-gray-400 italic">Live but empty. Cookie banner only.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="flex justify-between items-start mb-4">
+                        <i data-lucide="map-pin" class="text-red-600"></i>
+                        <span class="text-[10px] font-bold text-red-600 bg-red-50 px-2 py-1 rounded">CRITICAL MISSING</span>
+                    </div>
+                    <div class="text-xl font-black">UNCLAIMED</div>
+                    <div class="text-xs text-gray-500 uppercase font-bold mt-1">Google Business</div>
+                    <p class="text-[10px] mt-2 text-red-400 font-bold uppercase tracking-tighter">Immediate Action Required</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PART 2: THE COMPETITIVE GAP -->
+        <section class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                    <i data-lucide="bar-chart-3" class="text-red-600"></i> Brand Visibility Gap
+                </h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>LOKĀLI</span><span>74,000</span></div>
+                        <div class="h-2 w-full bg-gray-100 rounded-full"><div class="h-full bg-black rounded-full w-[100%]"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>UMAI CATERING</span><span>35,000</span></div>
+                        <div class="h-2 w-full bg-gray-100 rounded-full"><div class="h-full bg-gray-600 rounded-full w-[47%]"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>CRAVE CATERING</span><span>26,000</span></div>
+                        <div class="h-2 w-full bg-gray-100 rounded-full"><div class="h-full bg-gray-400 rounded-full w-[35%]"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1 text-red-600 uppercase tracking-widest italic"><span>GINO FOOD SOLUTIONS</span><span>921</span></div>
+                        <div class="h-2 w-full bg-red-100 rounded-full"><div class="h-full bg-red-600 rounded-full w-[2%] shadow-[0_0_10px_rgba(220,38,38,0.5)]"></div></div>
+                    </div>
+                </div>
+                <div class="mt-8 p-4 bg-red-50 rounded-xl border-l-4 border-red-600">
+                    <p class="text-xs text-red-800 italic font-semibold">"Gino has 20 years of experience but is invisible to the digital generation. This is our biggest opportunity."</p>
+                </div>
+            </div>
+
+            <div id="swot" class="grid grid-cols-2 gap-4">
+                <div class="bg-green-50 p-6 rounded-2xl border border-green-100">
+                    <h4 class="text-green-800 font-bold text-sm uppercase mb-2">Strengths</h4>
+                    <ul class="text-[10px] text-green-700 space-y-1 font-medium">
+                        <li>• 20 Years Experience</li>
+                        <li>• HACCP Certified</li>
+                        <li>• AAA Corporate Clients</li>
+                        <li>• Strong Video Content</li>
+                    </ul>
+                </div>
+                <div class="bg-red-50 p-6 rounded-2xl border border-red-100">
+                    <h4 class="text-red-800 font-bold text-sm uppercase mb-2">Weaknesses</h4>
+                    <ul class="text-[10px] text-red-700 space-y-1 font-medium">
+                        <li>• Low Social Followings</li>
+                        <li>• No Google Profile</li>
+                        <li>• Empty Website</li>
+                        <li>• No Press Coverage</li>
+                    </ul>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100">
+                    <h4 class="text-blue-800 font-bold text-sm uppercase mb-2">Opportunities</h4>
+                    <ul class="text-[10px] text-blue-700 space-y-1 font-medium">
+                        <li>• TikTok Dominance</li>
+                        <li>• SceneEats PR Feature</li>
+                        <li>• Ramadan 2026 Season</li>
+                        <li>• Low CPC Ad Market</li>
+                    </ul>
+                </div>
+                <div class="bg-yellow-50 p-6 rounded-2xl border border-yellow-100">
+                    <h4 class="text-yellow-800 font-bold text-sm uppercase mb-2">Threats</h4>
+                    <ul class="text-[10px] text-yellow-700 space-y-1 font-medium">
+                        <li>• Personal Brand Rivals</li>
+                        <li>• Rising Ad Costs</li>
+                        <li>• Competitor PR Lead</li>
+                        <li>• Market Saturation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PART 3: ACTION PLAN -->
+        <section id="plan" class="bg-black text-white rounded-3xl p-10 shadow-2xl">
+            <div class="mb-10 text-center">
+                <h2 class="text-3xl font-black uppercase tracking-tighter">The 90-Day Domination Roadmap</h2>
+                <p class="text-gray-400 mt-2">Zero-to-Hero Strategy Execution</p>
+            </div>
+
+            <div class="relative border-l-2 border-red-600 ml-4 md:ml-10 space-y-12">
+                <!-- PHASE 0 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-red-600 shadow-[0_0_10px_#C41E3A]"></div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="col-span-1">
+                            <span class="text-red-500 font-black text-xs uppercase tracking-widest">Phase 0</span>
+                            <h3 class="text-lg font-bold">Foundation Fix</h3>
+                            <p class="text-gray-500 text-xs">Days 1 - 15</p>
+                        </div>
+                        <div class="col-span-3 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                <span class="text-[10px] font-bold text-gray-400">CRITICAL</span>
+                                <p class="text-sm mt-1">Claim Google Business Profile & Request 20 Reviews</p>
+                            </div>
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                <span class="text-[10px] font-bold text-gray-400">CONVERSION</span>
+                                <p class="text-sm mt-1">Deploy WhatsApp Business + Unified Social Bios</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHASE 1 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white border-2 border-red-600"></div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="col-span-1">
+                            <span class="text-red-500 font-black text-xs uppercase tracking-widest">Phase 1</span>
+                            <h3 class="text-lg font-bold">Content Launch</h3>
+                            <p class="text-gray-500 text-xs">Month 1 - 2</p>
+                        </div>
+                        <div class="col-span-3 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                <span class="text-[10px] font-bold text-gray-400">VISIBILITY</span>
+                                <p class="text-sm mt-1">Daily Instagram Reels + TikTok (3-5x week)</p>
+                            </div>
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                <span class="text-[10px] font-bold text-gray-400">WEB</span>
+                                <p class="text-sm mt-1">Launch Functional Website with Booking Flows</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PHASE 2 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white border-2 border-red-600"></div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="col-span-1">
+                            <span class="text-red-500 font-black text-xs uppercase tracking-widest">Phase 2</span>
+                            <h3 class="text-lg font-bold">Amplify & Scale</h3>
+                            <p class="text-gray-500 text-xs">Month 3+</p>
+                        </div>
+                        <div class="col-span-3 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                <span class="text-[10px] font-bold text-gray-400">PR & INFLUENCE</span>
+                                <p class="text-sm mt-1">SceneEats Press Pitch + 3 Micro-Influencer Events</p>
+                            </div>
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                <span class="text-[10px] font-bold text-gray-400">ADS</span>
+                                <p class="text-sm mt-1">Facebook/IG Lead Gen Campaigns (Targeting Corporate & Weddings)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BUDGET & KPIs TABLE -->
+        <section class="grid md:grid-cols-3 gap-8">
+            <div class="col-span-2 bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+                <h3 class="text-xl font-bold mb-6">Target KPI Dashboard (Month 6)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left">
+                        <thead class="text-xs text-gray-400 uppercase border-b border-gray-50">
+                            <tr>
+                                <th class="pb-3">Metric</th>
+                                <th class="pb-3">Current</th>
+                                <th class="pb-3">Target (M6)</th>
+                                <th class="pb-3">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-50">
+                            <tr>
+                                <td class="py-4 font-bold">IG Followers</td>
+                                <td>921</td>
+                                <td class="text-green-600 font-bold">15,000</td>
+                                <td><span class="px-2 py-1 bg-blue-50 text-blue-600 text-[10px] font-bold rounded">GROWTH</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 font-bold">TikTok Followers</td>
+                                <td>79</td>
+                                <td class="text-green-600 font-bold">10,000</td>
+                                <td><span class="px-2 py-1 bg-purple-50 text-purple-600 text-[10px] font-bold rounded">VIRAL FOCUS</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 font-bold">Google Reviews</td>
+                                <td>0</td>
+                                <td class="text-green-600 font-bold">75+</td>
+                                <td><span class="px-2 py-1 bg-yellow-50 text-yellow-600 text-[10px] font-bold rounded">TRUST</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 font-bold">Monthly Inquiries</td>
+                                <td>~0</td>
+                                <td class="text-green-600 font-bold">60+</td>
+                                <td><span class="px-2 py-1 bg-green-50 text-green-600 text-[10px] font-bold rounded">ROI</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bg-gino-red text-white p-8 rounded-3xl shadow-lg relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 opacity-10">
+                    <i data-lucide="calculator" class="w-40 h-40"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4 italic">Recommended Budget</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between border-b border-white/20 pb-2">
+                        <span class="text-sm">Social Content</span>
+                        <span class="font-bold">EGP 6,000</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/20 pb-2">
+                        <span class="text-sm">Paid Ads</span>
+                        <span class="font-bold">EGP 8,000</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/20 pb-2">
+                        <span class="text-sm">Community Mgr</span>
+                        <span class="font-bold">EGP 4,000</span>
+                    </div>
+                    <div class="flex justify-between pt-4">
+                        <span class="text-lg font-bold">TOTAL/MO</span>
+                        <span class="text-2xl font-black">EGP 18,000</span>
+                    </div>
+                </div>
+                <p class="text-[10px] mt-6 text-white/60">Estimated 'Moderate' tier budget to hit 90-day targets.</p>
+            </div>
+        </section>
+
+        <!-- THE 5 HIGH IMPACT MOVES (For the decision makers) -->
+        <section class="bg-gray-100 rounded-3xl p-8 border border-gray-200">
+            <h3 class="text-xl font-black uppercase text-center mb-8">Management Priority List</h3>
+            <div class="grid md:grid-cols-5 gap-4">
+                <div class="bg-white p-4 rounded-2xl text-center border-b-4 border-red-600 shadow-sm">
+                    <div class="bg-red-50 w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="font-black text-red-600">1</span>
+                    </div>
+                    <p class="text-xs font-bold uppercase">Claim Google Profile</p>
+                </div>
+                <div class="bg-white p-4 rounded-2xl text-center border-b-4 border-red-600 shadow-sm">
+                    <div class="bg-red-50 w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="font-black text-red-600">2</span>
+                    </div>
+                    <p class="text-xs font-bold uppercase">Daily IG/TikTok Posting</p>
+                </div>
+                <div class="bg-white p-4 rounded-2xl text-center border-b-4 border-red-600 shadow-sm">
+                    <div class="bg-red-50 w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="font-black text-red-600">3</span>
+                    </div>
+                    <p class="text-xs font-bold uppercase">Fix ginofoods.com</p>
+                </div>
+                <div class="bg-white p-4 rounded-2xl text-center border-b-4 border-red-600 shadow-sm">
+                    <div class="bg-red-50 w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="font-black text-red-600">4</span>
+                    </div>
+                    <p class="text-xs font-bold uppercase">Micro-Influencer Barter</p>
+                </div>
+                <div class="bg-white p-4 rounded-2xl text-center border-b-4 border-red-600 shadow-sm">
+                    <div class="bg-red-50 w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="font-black text-red-600">5</span>
+                    </div>
+                    <p class="text-xs font-bold uppercase">Meta Lead Gen Ads</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 py-10">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm text-gray-400">© 2026 Gino Food Solutions Internal Strategic Document</p>
+            <p class="text-xs text-gray-300 mt-2 italic uppercase">Private & Confidential | Prepared for Board Review</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
